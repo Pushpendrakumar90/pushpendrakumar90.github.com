@@ -16,404 +16,563 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
     <script src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
     <style>
-        *{
-    margin: 0;
-    text-decoration: none;
-    padding: 0;
-    
+        * {
+            margin: 0;
+            text-decoration: none;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-}
-body{
-    background-color: #212121;
-    color: whitesmoke;
-}
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
 
+        body {
+            background-color: #212121;
+            color: whitesmoke;
+        }
 
+        img,
+        video,
+        iframe {
+            max-width: 100%;
+            height: auto;
+        }
 
-/* -------------navbar -- - start---------- */
-#navbar1{
-    height: 10vh;
-    width: 100%;
-    background-color: #212121;
-    position: fixed;
-    z-index: 56;
-    
-    
+        /* -------------navbar -- - start---------- */
+        #navbar1 {
+            min-height: 70px;
+            height: auto;
+            width: 100%;
+            background-color: #212121;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 56;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
 
+        #navbar {
+            padding-top: 100px;
+        }
 
-}
-#navbar{
-    padding-top: 100px;
-}
-#titlename{
-    font-size: 27px;
-    color: white;
-    font-weight: bold;
-    margin-left: 90px;
-    z-index: 56;
-  
-}
-#titlename b{
-    color:peru;
-}
+        #titlename {
+            font-size: clamp(20px, 3vw, 27px);
+            color: white;
+            font-weight: bold;
+            margin-left: clamp(0px, 5vw, 90px);
+            margin-bottom: 0;
+            z-index: 56;
+        }
 
-.navbarlist{
-    align-content: center;
-    /* position: fixed; */
-    left: 60%;
-    top: 3%; 
-    margin-right: 15px;
-    margin-top: 7px;
-    
-    
-}
+        #titlename b {
+            color: peru;
+        }
 
-.white{
-    color: white;
-}
-.margin-l{
-    margin-left: 2%;
-}
+        .navbarlist {
+            align-content: center;
+            margin-right: 15px;
+            margin-top: 7px;
+        }
 
-/* --navbar - end- */
+        .white {
+            color: white;
+            margin-bottom: 0;
+            transition: color 0.3s ease;
+        }
 
+        .white:hover {
+            color: peru;
+        }
 
-/* about start */
-.aboutBack{
-    opacity: 10%;
-    position: absolute;
-    font-size: 80px;
-}
-.meraLogo{
-   overflow: hidden;
-    
-    height: 160px;
-     width: 160px; 
-     border: 1px solid white;
-      margin-top: 15px; 
-       border-radius: 50%;
-}
-.meraLogo2{
-       height: 110%;
-       width: 96%;
-       border-radius: 50%;
-       
-}
-/* about end */
+        .margin-l {
+            margin-left: 2%;
+        }
+
+        /* --navbar - end- */
 
 
-.active2{
-    color: peru;
-    border-bottom: 1px solid peru;
-}
-.peru{
-    color: peru;
-}
-#home2{
-     
-     margin-top: 50px;
-      padding-top: 100px;
-}
+        /* about start */
+        .aboutBack {
+            opacity: 10%;
+            position: absolute;
+            font-size: clamp(40px, 8vw, 80px);
+            left: 0;
+            right: 0;
+            pointer-events: none;
+            white-space: nowrap;
+        }
 
-.homeIn{
-    flex-wrap: wrap;
-}
+        .meraLogo {
+            overflow: hidden;
+            height: 160px;
+            width: 160px;
+            border: 2px solid white;
+            margin-top: 15px;
+            border-radius: 50%;
+            margin-inline: auto;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
 
-#home2 p{
-    color: gray;
-}
-#home2 b{
-    color: white;
-}
+        .meraLogo:hover {
+            transform: scale(1.06);
+            box-shadow: 0 0 18px rgba(205, 133, 63, 0.5);
+        }
 
-.iconsign{
-    margin-right: 20px;
-}
-.close{
-    margin-right: 20px;
-    border-radius: 100px;
-      display: none;
-}
+        .meraLogo2 {
+            height: 100%;
+            width: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
 
-.allContent{
-    display: none;
-}
-
-/* --Resume start-- */
-
-.resumeBack{
-    font-size: 70px;
-    opacity: 60%;
-    padding-top: 70px;
-    position: absolute;
-    left: -0.5%;
-    /* top: -10%; */
-}
+        /* about end */
 
 
+        .active2 {
+            color: peru;
+            border-bottom: 1px solid peru;
+        }
 
-.resumeMain{
-padding-top: 50px;
-font-weight: 700;
- font-size: 38px;
-}
+        .peru {
+            color: peru;
+        }
 
-.project1{
-    color: white;
-    border-bottom: 3px solid yellow;
-}
-.projectBox{
-    height: 380px;
-     background-image: url('https://res.cloudinary.com/dumh9cpkq/image/upload/v1780748266/foodsath_zph8li.jpg');
-    background-size: cover;
-    cursor: pointer;
-    border-radius: 5px;
-    box-shadow: 0px 0px 5px 2px  grey;
-    transition: all 0.4s ease-in;
-}
-.projectBox:hover{
-    box-shadow: 0px 0px 5px 3px  grey;
-    opacity: 60%;
-}
-.projectBox:hover .top{
-    /* display: block; */
-    height: 26%;
-    background-color: rgb(63, 92, 92);
-    
-    opacity: 90%;
-}
-.projectBox:hover .top .DU{
-    opacity: 100%;
-    /* display: block; */
-    height: 26%;
-    background-color: rgb(63, 92, 92);
-    opacity: 90%;
-    transition: all 1s ease-in;
-}
+        #home2 {
+            margin-top: 50px;
+            padding-top: 100px;
+            overflow: hidden;
+        }
 
+        .homeIn {
+            flex-wrap: wrap;
+        }
 
+        #home2 p {
+            color: gray;
+        }
 
-.projectBox1{
-    height: 380px;
-     background-image: url('https://res.cloudinary.com/dumh9cpkq/image/upload/v1780748275/findProperty_gpnl1d.jpg');
-    background-size: cover;
-    cursor: pointer;
-    border-radius: 5px;
-    box-shadow: 0px 0px 5px 2px  grey;
-    transition: all 0.4s ease-in;
-}
-.projectBox1:hover{
-    box-shadow: 0px 0px 5px 3px  grey;
-    opacity: 60%;
-}
-.projectBox1:hover .top{
-    /* display: block; */
-    height: 26%;
-    background-color: rgb(63, 92, 92);
-    
-    opacity: 90%;
-}
-.projectBox1:hover .top .DU{
-    opacity: 100%;
-    /* display: block; */
-    height: 26%;
-    background-color: rgb(63, 92, 92);
-    opacity: 90%;
-    transition: all 1s ease-in;
-}
+        #home2 b {
+            color: white;
+        }
 
+        #home2 progress {
+            width: 100%;
+            height: 12px;
+        }
 
+        .iconsign {
+            margin-right: 10px;
+            cursor: pointer;
+        }
 
+        .close {
+            margin-right: 10px;
+            border-radius: 100px;
+            display: none;
+            cursor: pointer;
+        }
 
-.projectA{
-    height: 74%;
-    padding-top: 90px;
-}
-.top .DU{
-    /* display: none; */
-    opacity: 0;
-}
+        .allContent {
+            display: none;
+            width: 100%;
+        }
 
+        /* --Resume start-- */
+        #resume {
+            position: relative;
+            overflow: hidden;
+        }
 
-.link{
-    font-size: 40px;
-    padding-left: 10px;
-    padding-top: 300px;
-    color: rgb(12, 175, 239);
-    text-decoration: none;
-}
+        .resumeBack {
+            font-size: clamp(38px, 8vw, 70px);
+            opacity: 60%;
+            padding-top: 70px;
+            position: absolute;
+            left: 0;
+            right: 0;
+            pointer-events: none;
+        }
 
-/* education start */
-.projectBox2{
-    height: 310px;
-    cursor:copy;
-    border-radius: 5px;
-    box-shadow: 0px 0px 5px 2px  grey;
-   
-}
-.projectBox3{
-    height: 310px;
-    cursor: copy;
-    border-radius: 5px;
-    box-shadow: 0px 0px 5px 2px  grey;
-}
+        .resumeMain {
+            padding-top: 50px;
+            font-weight: 700;
+            font-size: clamp(28px, 4vw, 38px);
+            position: relative;
+            z-index: 2;
+        }
 
-/* education end */
+        .project1 {
+            color: white;
+            border-bottom: 3px solid yellow;
+        }
 
-/* contact me start  */
-.main i{
-    border-radius: 50%;
-    padding: 15px;
-    background: gray;
-    cursor: pointer;
-}
-/* contact me end */
+        .projectBox {
+            height: 380px;
+            background-image: url('https://res.cloudinary.com/dumh9cpkq/image/upload/v1780748266/foodsath_zph8li.jpg');
+            background-size: cover;
+            background-position: center;
+            cursor: pointer;
+            border-radius: 5px;
+            box-shadow: 0px 0px 5px 2px grey;
+            transition: all 0.4s ease-in;
+            overflow: hidden;
+        }
 
+        .projectBox:hover {
+            transform: translateY(-6px);
+            box-shadow: 0px 8px 18px rgba(205, 133, 63, 0.4);
+            opacity: 0.92;
+        }
 
+        .projectBox:hover .top {
+            min-height: 26%;
+            background-color: rgb(63, 92, 92);
+            opacity: 90%;
+        }
 
+        .projectBox:hover .top .DU {
+            opacity: 100%;
+            transition: all 0.5s ease-in;
+        }
 
-.myPic{
-    background-image: url('pushpendra-kumar.jpeg');
-    background-repeat: no-repeat;
-    background-size: cover;
-}
+        .projectBox1 {
+            height: 380px;
+            background-image: url('https://res.cloudinary.com/dumh9cpkq/image/upload/v1780748275/findProperty_gpnl1d.jpg');
+            background-size: cover;
+            background-position: center;
+            cursor: pointer;
+            border-radius: 5px;
+            box-shadow: 0px 0px 5px 2px grey;
+            transition: all 0.4s ease-in;
+            overflow: hidden;
+        }
 
+        .projectBox1:hover {
+            transform: translateY(-6px);
+            box-shadow: 0px 8px 18px rgba(205, 133, 63, 0.4);
+            opacity: 0.92;
+        }
 
+        .projectBox1:hover .top {
+            min-height: 26%;
+            background-color: rgb(63, 92, 92);
+            opacity: 90%;
+        }
 
+        .projectBox1:hover .top .DU {
+            opacity: 100%;
+            transition: all 0.5s ease-in;
+        }
 
+        .projectA {
+            height: 74%;
+            padding-top: 90px;
+        }
 
+        .top .DU {
+            opacity: 0;
+        }
 
+        .link {
+            font-size: 40px;
+            padding-left: 10px;
+            padding-top: 300px;
+            color: rgb(12, 175, 239);
+            text-decoration: none;
+            display: inline-block;
+            transition: transform 0.3s ease;
+        }
 
+        .link:hover {
+            transform: scale(1.15);
+        }
 
-/* for screen optimization */
-@media screen and (max-width: 737px) {
-    .navbarlist{
-        display: none;
-        background-color: #212121;
-        width: 100%;
-        margin-left: 10px;
-    }
-}
+        /* education start */
+        .projectBox2,
+        .projectBox3 {
+            min-height: 260px;
+            height: auto;
+            padding: 15px 20px;
+            cursor: copy;
+            border-radius: 5px;
+            box-shadow: 0px 0px 5px 2px grey;
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
 
-@media screen and (max-width: 900px) {
-    .myPic{
-        display: none;
-       
-    }
-}
+        .projectBox2:hover,
+        .projectBox3:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 16px rgba(205, 133, 63, 0.35);
+        }
 
+        .projectBox2 .projectA,
+        .projectBox3 .projectA {
+            height: auto;
+            padding-top: 40px;
+        }
 
-@media screen and (max-width: 400px) {
-    .myPic{
-        height: 200px;
-        width: 200px;
-        border-radius: 15px;
-    }
-    .home0{
-        flex-direction: column-reverse;
-        width: 100%;
-        align-items: center;
-        /* font-size: 15px; */
-       
-    
-    }
-    .myDic {
-        width: 100%;
-    }
+        /* education end */
 
-    .button1 button{
-        display: none;
-    }
-}
+        /* contact me start  */
+        #home5 {
+            overflow: hidden;
+        }
 
+        .main i {
+            border-radius: 50%;
+            padding: 15px;
+            background: gray;
+            cursor: pointer;
+            display: inline-block;
+            transition: transform 0.3s ease, background 0.3s ease;
+        }
 
-@media screen and (min-width: 737px) {
-    .iconsign{
-        display: none;
-    }
-    .fontsize{
-    font-size: 18px;
-   
-}
-}
+        .main i:hover {
+            transform: scale(1.15) rotate(6deg);
+            background: peru;
+        }
 
+        .main p {
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
 
+        /* contact me end */
 
+        /* Hero image restored + floating animation */
+        .myPic {
+            background-image: url('pushpendra-kumar.jpeg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center top;
+            min-height: 360px;
+            border-radius: 16px;
+            border: 2px solid rgba(205, 133, 63, 0.4);
+            box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
+            animation: floatPic 4s ease-in-out infinite;
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
 
-/* only for loader  */
-body {
-        margin:0;
-        padding:0;
-        background:#d4cbcb;
-}
+        .myPic:hover {
+            transform: scale(1.03);
+            box-shadow: 0 12px 32px rgba(205, 133, 63, 0.45);
+        }
 
-#loader
-{
-    margin:0;
-    padding:0;
-    position:absolute;
-    top:50%;
-    left:50%;
-    transform:translate(-50%,-50%);
-    color:    #0000ff;
-}
+        @keyframes floatPic {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
 
-#loader span
-{
-    color: white    ; 
-    /* background:#fff; */
-    padding: 7px 25px;
-    font-size: medium;
-    font-family:arial;
-    font-weight: 900;
-    display: table-cell;
-    box-shadow: 1px 10px 1px   #ff8000;
-    transition: all 1s ease-in;
-    animation: animate 0.5s infinite;
- }
- 
+        .button1 button {
+            min-width: 115px;
+            padding: 10px 18px;
+            font-size: 12px;
+            border-radius: 50px;
+            white-space: nowrap;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
 
- @keyframes animate 
- {
-    0%
-    {
-        transform: translateY(0px);
-        box-shadow:inset  0 0 5px rgba(0,0,0,0.3), 0 5px 0    #ff8000, 0 15px 5px rgba(0,0,0,0);
-    }
-    50%
-    {
-        transform: translateY(-20px);
-        box-shadow:inset  0 0 5px rgba(0,0,0,0.3), 0 5px 0     #ffffff, 0 15px 5px rgba(0,0,0,0.6);
-    }
-    100%
-    {
-        transform: translateY(0px);
-        box-shadow:inset  0 0 5px rgba(0,0,0,0.3), 0 5px 0 #008000, 0 15px 5px rgba(0,0,0,0);
-    }
- }
+        .button1 button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 14px rgba(205, 133, 63, 0.4);
+        }
 
- #loader span:nth-child(1)
- {
-    animation-delay: 0.2s;
- }
- #loader span:nth-child(2)
- {
-    animation-delay: 0.4s;
- }
- #loader span:nth-child(3)
- {
-    animation-delay: 0.6s;
- }
- #loader span:nth-child(4)
- {
-    animation-delay: 0.8s;
- }
- #loader span:nth-child(5)
- {
-    animation-delay: 1s;
- }
+        /* Safe fade-up animation */
+        .fade-up {
+            animation: fadeUpSafe 0.8s ease both;
+        }
 
- /* loadre css ended */
+        @keyframes fadeUpSafe {
+            from {
+                transform: translateY(25px);
+            }
+            to {
+                transform: translateY(0);
+            }
+        }
+
+        /* for screen optimization */
+        @media screen and (max-width: 737px) {
+            .navbarlist {
+                display: none;
+                background-color: #212121;
+                width: 100%;
+                margin-left: 0;
+                margin-right: 0;
+                padding: 10px 0;
+                justify-content: center;
+                border-top: 1px solid #333;
+            }
+
+            .navbarlist .nav {
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+            }
+
+            .fontsize {
+                font-size: 16px;
+            }
+
+            #home2 {
+                padding-top: 70px;
+                margin-top: 20px;
+            }
+
+            .projectBox,
+            .projectBox1 {
+                height: 300px;
+            }
+
+            .projectA {
+                padding-top: 40px;
+            }
+        }
+
+        @media screen and (max-width: 900px) {
+            .myPic {
+                display: block;
+                width: 260px;
+                max-width: 85%;
+                min-height: 280px;
+                margin: 25px auto 0;
+            }
+        }
+
+        @media screen and (max-width: 576px) {
+            #navbar {
+                padding-top: 85px;
+            }
+
+            .home0 {
+                flex-direction: column-reverse;
+                width: 100%;
+                align-items: center;
+            }
+
+            .myPic {
+                width: 220px;
+                min-height: 240px;
+                margin: 15px auto 10px;
+            }
+
+            .myDic {
+                width: 100%;
+                text-align: center !important;
+                align-items: center;
+            }
+
+            .myDic h1,
+            .myDic h4,
+            .myDic h6 {
+                padding-top: 0.75rem !important;
+                padding-bottom: 0.75rem !important;
+            }
+
+            .button1 {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .meraLogo {
+                height: 140px;
+                width: 140px;
+            }
+
+            .para {
+                padding: 15px !important;
+            }
+
+            #loader span {
+                padding: 5px 10px;
+                font-size: 12px;
+            }
+        }
+
+        @media screen and (min-width: 738px) {
+            .iconsign,
+            .close {
+                display: none !important;
+            }
+
+            .navbarlist {
+                display: block !important;
+            }
+
+            .fontsize {
+                font-size: 18px;
+            }
+        }
+
+        /* only for loader  */
+        #loader {
+            margin: 0;
+            padding: 0;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #0000ff;
+            white-space: nowrap;
+            z-index: 9999;
+        }
+
+        #loader span {
+            color: white;
+            padding: 7px 25px;
+            font-size: medium;
+            font-family: arial;
+            font-weight: 900;
+            display: table-cell;
+            box-shadow: 1px 10px 1px #ff8000;
+            transition: all 1s ease-in;
+            animation: animate 0.5s infinite;
+        }
+
+        @keyframes animate {
+            0% {
+                transform: translateY(0px);
+                box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3), 0 5px 0 #ff8000, 0 15px 5px rgba(0, 0, 0, 0);
+            }
+            50% {
+                transform: translateY(-20px);
+                box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3), 0 5px 0 #ffffff, 0 15px 5px rgba(0, 0, 0, 0.6);
+            }
+            100% {
+                transform: translateY(0px);
+                box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3), 0 5px 0 #008000, 0 15px 5px rgba(0, 0, 0, 0);
+            }
+        }
+
+        #loader span:nth-child(1) {
+            animation-delay: 0.2s;
+        }
+        #loader span:nth-child(2) {
+            animation-delay: 0.4s;
+        }
+        #loader span:nth-child(3) {
+            animation-delay: 0.6s;
+        }
+        #loader span:nth-child(4) {
+            animation-delay: 0.8s;
+        }
+        #loader span:nth-child(5) {
+            animation-delay: 1s;
+        }
+
+        /* loadre css ended */
     </style>
 </head>
 
@@ -422,8 +581,6 @@ body {
     <center>
 
         <!-- loader added -->
-
-
         <h1 id="loader">
             <span>W</span>
             <span>E</span>
@@ -443,16 +600,16 @@ body {
         <div class="allContent">
             <header>
 
-                <div class="navbar " id="navbar1">
-                    <div class="title ">
+                <div class="navbar" id="navbar1">
+                    <div class="title">
                         <p id="titlename">My <b> Portfolio</b></p>
                     </div>
                     <i class="bi bi-list text-white text-start iconsign fs-4"></i>
-                    <i class="bi bi-x-circle text-danger bg-light  text-start close fs-4"></i>
-                    <div class="navbarlist ">
+                    <i class="bi bi-x-circle text-danger bg-light text-start close fs-4"></i>
+                    <div class="navbarlist">
                         <ul class="nav justify-content-center margin-left">
                             <li class="nav-item">
-                                <a class="nav-link  fontsize" aria-current="page" href="#navbar">
+                                <a class="nav-link fontsize" aria-current="page" href="#navbar">
                                     <p class="white underline active">Home</p>
                                 </a>
                             </li>
@@ -478,8 +635,6 @@ body {
                             </li>
                         </ul>
                     </div>
-
-
                 </div>
 
             </header><br>
@@ -489,17 +644,14 @@ body {
             <!--  -------------home -- - start----- --------------- -->
             <main>
                 <div class="container-fluid" id="navbar">
-                    <div class="row d-flex justify-content-center home0">
-                        <div class="col-sm-6 col-md-5 d-flex text-start flex-column myDic">
+                    <div class="row d-flex justify-content-center align-items-center home0 px-3">
+                        <div class="col-12 col-sm-10 col-md-5 d-flex text-start flex-column myDic fade-up">
                             <br><br><br>
-                            <h6 class=" pt-5 pb-2 peru six">HELLO,</h6>
+                            <h6 class="pt-5 pb-2 peru six">HELLO,</h6>
                             <h1 class="pb-5 text-white one">I'm <b class="peru"> Pushpendra <br> Kumar </b></h1>
                             <h4 class="pt-5 pb-4 text-white four">I am a
-
-
                                 <div class="logintype d-inline-block">
                                     <div class="div1">
-
                                         <span>&nbsp; W</span>
                                         <span>e</span>
                                         <span>b </span>
@@ -516,71 +668,53 @@ body {
                                         <span> </span>|
                                     </div>
                                 </div>
-
-
-
-
                             </h4>
                             <h4 class="pt-5 pb-2 text-white four">A junior Web Application Developer</h4>
-                            <div class="d-flex gap-4 button1">
-                                <button class="btn btn-warning fb-4 mb-5 "
-                                    style=" width: 20%; font-size: 10px; border-radius: 50%; "
-                                    title="view my all work">MY
-                                    WORKS</button>
-                                <button class="btn text-white border"
-                                    style=" width: 20%; height: 40%; font-size: 10px; border-radius: 50%;"
-                                    title="go youtube">YOUTUBE</button>
+                            <div class="d-flex gap-3 button1 mt-2">
+                                <button class="btn btn-warning mb-3 mb-sm-5" title="view my all work">MY WORKS</button>
+                                <button class="btn text-white border mb-3 mb-sm-5" title="go youtube">YOUTUBE</button>
                             </div><br>
 
                         </div>
-                        <div class="col-4 my-md-5 mt-3  text-white myPic"></div>
+                        <div class="col-12 col-md-4 my-md-5 mt-3 text-white myPic"></div>
                     </div>
                 </div>
 
-
-
-
                 <!--  -------------home -- - end----- --------------- -->
 
-
-
-
                 <!--about - start--->
-
-                <div class="container-fluid mb-4" id="home2">
+                <div class="container-fluid mb-4 px-3 fade-up" id="home2">
                     <div class="row d-flex justify-content-center gap-4 homeIn">
-                        <div class="col-md-5 col-sm-6">
-                            <div class="row d-flex flex-wrap ">
-                                <div class="col-6">
-                                    <div class="meraLogo"> 
-                                        <img src="pushpendra-kumar.jpeg" class="meraLogo2">
+                        <div class="col-12 col-md-5">
+                            <div class="row d-flex flex-wrap align-items-center">
+                                <div class="col-12 col-sm-5">
+                                    <div class="meraLogo">
+                                        <img src="pushpendra-kumar.jpeg" class="meraLogo2" alt="Pushpendra Kumar">
                                     </div>
                                 </div>
-                                <div class="col-6">
-                                    <p class="mt-5 my-1 text-start">Name: Pushpendra Kumar</p>
-                                    <p class=" my-2 text-start">Job Roll: Full Stack Developer</p>
-                                    <p class=" my-2 text-start">experience: fresher</p>
-                                    <p class=" my-2 text-start">Current Add: Noida sector 15</p>
+                                <div class="col-12 col-sm-7">
+                                    <p class="mt-4 mt-sm-5 my-1 text-center text-sm-start">Name: Pushpendra Kumar</p>
+                                    <p class="my-2 text-center text-sm-start">Job Roll: Full Stack Developer</p>
+                                    <p class="my-2 text-center text-sm-start">experience: fresher</p>
+                                    <p class="my-2 text-center text-sm-start">Current Add: Noida sector 15</p>
                                 </div>
                             </div>
-                            <div class="row ">
-                                <p class="mt-4 text-start "><b>Skills:</b></p>
-                                <p class=" text-start mt-3 ">mongo db (mongoose) (70%) </p>
-                                <progress class="text-white  mb-4" value="70" max="100"></progress>
-                                <p class=" text-start ">html,css ,js,react ,express, next,node js (80%) </p>
-                                <progress class="text-white mb-4 " value="80" max="100"></progress>
-                                <p class=" text-start ">DSA (85%) </p>
-                                <progress class="text-white  mb-4" value="85" max="100"></progress>
-                                <p class=" text-start ">Make Responsive and dynmic(100%) </p>
-                                <progress class="text-white  mb-4" value="90" max="100"></progress>
-
+                            <div class="row px-2">
+                                <p class="mt-4 text-start"><b>Skills:</b></p>
+                                <p class="text-start mt-3">mongo db (mongoose) (70%) </p>
+                                <progress class="text-white mb-4" value="70" max="100"></progress>
+                                <p class="text-start">html,css ,js,react ,express, next,node js (80%) </p>
+                                <progress class="text-white mb-4" value="80" max="100"></progress>
+                                <p class="text-start">DSA (85%) </p>
+                                <progress class="text-white mb-4" value="85" max="100"></progress>
+                                <p class="text-start">Make Responsive and dynmic(100%) </p>
+                                <progress class="text-white mb-4" value="90" max="100"></progress>
                             </div>
-
                         </div>
-                        <div class="col-md-5 col-sm-6 text-white text-start">
-                            <h1 class="aboutBack  fw-bolder">About Me</h1>
-                            <h1 class="mt-5">About Me </h1>
-                            <p class="mt-4 m-3 ">with over hand-on-exprience, web app,
+                        <div class="col-12 col-md-5 text-white text-start position-relative">
+                            <h1 class="aboutBack fw-bolder">About Me</h1>
+                            <h1 class="mt-5 position-relative">About Me </h1>
+                            <p class="mt-4 m-3">with over hand-on-exprience, web app,
                                 accompanied by batchelor's degree computer science profient in Web designing testing,
                                 DSA , customer behavior demonstrated success in leading impactful projects and providing
                                 effective mentorship.</p>
@@ -604,28 +738,24 @@ body {
             <!--about - end--->
 
             <!-- Resume start -->
-            <div class="container pt-5" id="resume">
+            <div class="container pt-5 px-3 fade-up" id="resume">
                 <div class="row">
-                    <!-- <h3 class="text-white resumeMain">Resume</h3> -->
-                    <h1 class="resumeBack  fw-bolder">RESUME</h1>
+                    <h1 class="resumeBack fw-bolder">RESUME</h1>
                 </div>
                 <div class="row">
                     <h3 class="text-white resumeMain">Resume</h3>
-                    <!-- <h1 class="resumeBack  fw-bolder">RESUME</h1> -->
                     <p class="para p-5 pt-3 text-center text-white">currently i am a fresher
-                        a projects as-property find app, e-commerse app ~ using node js and mongo db database for Data storation. I
-                        .
+                        a projects as-property find app, e-commerse app ~ using node js and mongo db database for Data
+                        storation. I.
                     </p>
                 </div>
 
-
                 <div class="row">
-
                     <h3 class="project1 fw-bolder p-2">Projects</h3>
                 </div>
-                <div class="row d-flex justify-content-center gap-4 mt-4">
-                    <div class="col-md-5 border projectBox">
-                        <div class="row top">
+                <div class="row d-flex justify-content-center gap-4 mt-4 px-2">
+                    <div class="col-12 col-md-5 border projectBox">
+                        <div class="row top p-2">
                             <h5 class="peru text-start fw-bolder DU">oct-nov (2025)</h5>
                             <h5 class="text-light text-start DU">e-commerse app</h5>
                             <p class="text-light text-start DU">Technologo used mode js db mongo db</p>
@@ -635,22 +765,18 @@ body {
                                 <i class="bi bi-hand-thumbs-up-fill link"></i>
                             </a>
                         </div>
-
                     </div>
-                    <div class="col-md-5 border projectBox1">
-                        <div class="row top">
+                    <div class="col-12 col-md-5 border projectBox1">
+                        <div class="row top p-2">
                             <h5 class="peru text-start fw-bolder DU">Dec-Jan (2025-26)</h5>
                             <h5 class="text-light text-start DU">Properties Finding web App </h5>
                             <p class="text-light text-start DU">Technologo Mern full stack</p>
                         </div>
                         <div class="row projectA">
-                            
-                                <i class="bi bi-hand-thumbs-up-fill link"></i>
-                            
+                            <i class="bi bi-hand-thumbs-up-fill link"></i>
                         </div>
                     </div>
                 </div>
-
 
                 <!-- education section -->
                 <section>
@@ -658,19 +784,18 @@ body {
                     <div class="row">
                         <h3 class="project1 fw-bolder p-2">Education-</h3>
                     </div>
-                    <div class="row d-flex justify-content-center gap-4 mt-4">
-                        <div class="col-md-5 border projectBox2">
+                    <div class="row d-flex justify-content-center gap-4 mt-4 px-2">
+                        <div class="col-12 col-md-5 border projectBox2">
                             <div class="row">
-                                <h5 class="peru text-start fw-bolder mt-4 "> SESSION [2022 - 2025]</h5>
+                                <h5 class="peru text-start fw-bolder mt-4"> SESSION [2022 - 2025]</h5>
                                 <h4 class="text-light text-start">Batchelor of Computer Application</h4>
                                 <p class="text-light text-start">MCU Bhopal [M P]</p>
                             </div>
                             <div class="row projectA">
                                 <h5 class="text-light">GRADE- first Division 75%</h5>
                             </div>
-
                         </div>
-                        <div class="col-md-5 border projectBox3">
+                        <div class="col-12 col-md-5 border projectBox3">
                             <div class="row">
                                 <h5 class="peru text-start fw-bolder mt-4">SESSION [2021 - 2022]</h5>
                                 <h4 class="text-light text-start">Higher Secondary School</h4>
@@ -683,44 +808,43 @@ body {
                     </div>
                     <br><br>
 
-                   <a href='https://res.cloudinary.com/dumh9cpkq/image/upload/v1780749664/resume_uwfujp.jpg' target='_blank'> <button class="btn btn-success">Check CV</button></a>
+                    <a href='https://res.cloudinary.com/dumh9cpkq/image/upload/v1780749664/resume_uwfujp.jpg'
+                        target='_blank'> <button class="btn btn-success">Check CV</button></a>
                 </section>
-
             </div>
-
 
             <!-- Resume End-->
 
             <!-- contact us start -->
-            <div class="container-fluid" id="home5">
-
-                <div class="row text-white text-center py-5">
-                    <h1 class="aboutBack  fw-bolder">Contact Me</h1>
+            <div class="container-fluid px-3 fade-up" id="home5">
+                <div class="row text-white text-center py-5 position-relative">
+                    <h1 class="aboutBack fw-bolder">Contact Me</h1>
                     <h3 class="text-white resumeMain">Contact Me</h3>
                 </div>
                 <div class="row">
-                    <p class="text-white py-5"> Below are the details to reach out to Me!</p>
+                    <p class="text-white py-3 py-md-5"> Below are the details to reach out to Me!</p>
                 </div>
-                <div class="row d-flex justify-content-evenly py-5 main ">
-                    <div class="col-sm-6 col-md-2">
+                <div class="row d-flex justify-content-evenly py-4 py-md-5 main gy-4">
+                    <div class="col-12 col-sm-6 col-md-3">
                         <i class="bi bi-geo text-white"></i>
-                        <h5 class="text-white p-4">ADDRESS</h5>
+                        <h5 class="text-white p-3 p-md-4">ADDRESS</h5>
                         <p class="text-white p-2">Noida sector 15</p>
                     </div>
-                    <div class="col-sm-6 col-md-2">
+                    <div class="col-12 col-sm-6 col-md-3">
                         <i class="bi bi-telephone-fill text-white"></i>
-                        <h5 class="text-white p-4">Contact Number</h5>
+                        <h5 class="text-white p-3 p-md-4">Contact Number</h5>
                         <p class="text-white p-2">+91 6307856994</p>
                     </div>
-                    <div class="col-sm-6 col-md-2">
+                    <div class="col-12 col-sm-6 col-md-3">
                         <i class="bi bi-envelope text-white"></i>
-                        <h5 class="text-white p-4">E-mail Address</h5>
+                        <h5 class="text-white p-3 p-md-4">E-mail Address</h5>
                         <p class="text-white p-2">pushpendrakumar65178@gmail.com</p>
                     </div>
-                    <div class="col-sm-6 col-md-2">
+                    <div class="col-12 col-sm-6 col-md-3">
                         <i class="bi bi-globe-americas-fill text-white"></i>
-                        <h5 class="text-white p-4">Get CV</h5>
-                       <a href='https://res.cloudinary.com/dumh9cpkq/image/upload/v1780749664/resume_uwfujp.jpg' target='_blank'> <button class="btn btn-success p-2" >Check CV</button></a>
+                        <h5 class="text-white p-3 p-md-4">Get CV</h5>
+                        <a href='https://res.cloudinary.com/dumh9cpkq/image/upload/v1780749664/resume_uwfujp.jpg'
+                            target='_blank'> <button class="btn btn-success p-2">Check CV</button></a>
                     </div>
                 </div>
             </div>
@@ -731,310 +855,121 @@ body {
 
     <script>
         menuButton = document.querySelector('.active');
-menuButton3 = document.querySelector('.active3');
-menuButton4 = document.querySelector('.active4');
-// menuButton5 = document.querySelector('.active5');
-menuButton6 = document.querySelector('.active6');
-menuButton.addEventListener('click',function() {
-
-    menuButton.classList.add('active2');
-     menuButton4.classList.remove('active2');
-    menuButton6.classList.remove('active2');
-    //  menuButton5.classList.remove('active2');
-    menuButton3.classList.remove('active2');
-
-    
-})
-
-menuButton3.addEventListener('click',function() {
-
-
-    menuButton3.classList.add('active2');
-     menuButton.classList.remove('active2');
-      menuButton4.classList.remove('active2');
-      menuButton6.classList.remove('active2');
-    //   menuButton5.classList.remove('active2');
-})
-
-menuButton4.addEventListener('click',function() {
-
-    menuButton4.classList.add('active2');
-     menuButton3.classList.remove('active2');
-      menuButton6.classList.remove('active2');
-      menuButton.classList.remove('active2');
-    //   menuButton5.classList.remove('active2');
-})
-
-// menuButton5.addEventListener('click',function() {
-
-//     menuButton5.classList.add('active2');
-//      menuButton4.classList.remove('active2');
-//       menuButton6.classList.remove('active2');
-//          menuButton.classList.remove('active2');
-//     menuButton3.classList.remove('active2');
-// })
-
-menuButton6.addEventListener('click',function() {
-
-    menuButton6.classList.add('active2');
-    //  menuButton5.classList.remove('active2');
-        menuButton4.classList.remove('active2');
-           menuButton.classList.remove('active2');
-       menuButton3.classList.remove('active2');
-})
-
-
-
-
-
-
-let iconsing = document.querySelector('.iconsign');
-let navbarlist = document.querySelector('.navbarlist');
-let close = document.querySelector('.close');
-
-iconsing.addEventListener('click', function() {
-  navbarlist.style.display = 'flex' ;
-  navbarlist.style.fontSize = '8px' ;
-  iconsing.style.display = 'none' ;
-//   navbarlist.style.display = 'flex' ;
-close.style.display = 'inline' ;
-  
-  
-    
-});
-
-close.addEventListener('click', function() {
-
-   navbarlist.style.display = 'none' ;
-   iconsing.style.display = 'inline' ;
-   close.style.display = 'none' ;
-  
-    
-});
-
-let allContent = document.querySelector('.allContent');
-let loader = document.querySelector('#loader');
-setTimeout(() => {
-    
-         allContent.style.display = 'inline';
-        loader.style.display = 'none';
-    
-}, 1000);
-
-
-
-
-
-// // for self practice
-// let strings = '1'+2+3;
-// console.log(typeof(strings));
-// let then = 3/"3";
-// let then1 = "3"/3;
-
-// console.log(typeof(then));
-// console.log(typeof(then1));
-
-// if(strings === '3'+2+3){
-//     console.log('your condition is right first');
-// }
-// else if(strings === '1'+2+3){
-//          console.log('your condition is right second');
-// }
-// else("your condition is wrong");
-
-
-// // fetch('https://jsonplaceholder.typicode.com/todos/1')
-// // .then(res => res.json())
-// // .then(res => console.log(res.userId))
-
-
-// // fetch examples
-// async function hello(){
-// let res = await fetch('https://jsonplaceholder.typicode.com/todos/1')
-// let data = await res.json()
-// console.log(data)
-// };
-
-
-// hello();
-
-// //promise example
-// let val = 9999;
-// let myPromise = new Promise( function(res, rej){
-//     if(val === 9999){
-//         res('promise resolved')
-//     }
-//     else{
-//         rej("promise resolved");
-//     }
-// })
-// // sync 
-// myPromise.then(function(mes){
-//     console.log(mes);
-
-// })
-// .then(function(err){
-//     console.log(err);
-    
-// })
-// //async-
-// async function checkPromise(){
-//     let result = await myPromise;
-    
-//     console.log(result);
-// };
-
-//  checkPromise();
-
-
-
-// console.log('2'+3+3);
-// console.log(3+4+'7');
-// console.log(2*'7');
-
-const arr = [a= 10, b= 20, c= 30];
-
-// let a = arr[0];
-// let b = arr[1];
-// let c = arr[2];
-
-let [f , g ,h] = arr;
-
-//console.log(f, g, h); // with out swap op
-
-[g, h, f] = [f, g, h]
-
-//console.log(f, g, h);// after swap output
-
-//console.log(a,b,c); // first output
-
-const user = {
-    name: 'atul',
-    age: 20,
-    city: 'noida',
-    normal: function(){
-        // console.log(this.name);
-    },
-    arro: () => {
-        // console.log(this.age);
-        // console.log('app yah properties nhi use kr dekh skte');
-    }
-}
-
-user.normal();
-user.arro();
-
- user.name = 'hanuman singh';
-
-
- let {name, age, city} = user;
-
-//  console.log(name, age, city);
- 
-
-
-// console.log(user.name);
-
-
-class student{
-    constructor(...num){
-        // this.num = num,
-         [this.n,this.a,this.c,this.ad,this.ps] = num;
-        
-        
-    }
-
-    showName(){
-            console.log(this.n);
-    }
-
-    showAge(){
-         console.log(this.a);
-    }
-
-    showCity(){
-         console.log(this.c);
-    }
-
-    showAdd(){
-         console.log(this.ad);
-    }
-
-    showPassInc(){
-         console.log(`${this.ps}@abcde`);
-    }
-
-}
-
-let student1 = new student("atul",29,'noida', 'kamasin',87678);
-
-// student1.showName(); 
-// student1.showAge(); 
-// student1.showCity(); 
-// student1.showAdd(); 
-// student1.showPassInc();
-
-
-
-//table print 2 to 10 
-for(let x = 2; x <= 10; x++){
-    
-    console.log(`\n`);
-    
-    for(let y = 1; y <= 10; y++){
-        // console.log(`${x*y}`);
-        
-    }
-}
-
-
-
-fetch('https://jsonplaceholder.typicode.com/todos/1')
-.then(res => res.json())
-.then(res => res)
-
-let res1 = {userId: 1, userName: 'atul singh',secondName: 'dheeraj', Status: 200};
-
-async function recive(){
-    let user = await fetch('https://jsonplaceholder.typicode.com/todos/1')
-     res1 = user.json()
-    // console.log(res1);
-    
-}
-
-recive();
-
-
-
-
-const promise1 = new Promise((res, rej) => {
-
-    try{
-        if(res1){
-            res(`exicute: ${res1.userId}\n userName: ${res1.userName}\n secondName: ${res1.secondName} \n PRO-Status: ${res1.Status}`);
-           
+        menuButton3 = document.querySelector('.active3');
+        menuButton4 = document.querySelector('.active4');
+        menuButton6 = document.querySelector('.active6');
+
+        menuButton.addEventListener('click', function () {
+            menuButton.classList.add('active2');
+            menuButton4.classList.remove('active2');
+            menuButton6.classList.remove('active2');
+            menuButton3.classList.remove('active2');
+        })
+
+        menuButton3.addEventListener('click', function () {
+            menuButton3.classList.add('active2');
+            menuButton.classList.remove('active2');
+            menuButton4.classList.remove('active2');
+            menuButton6.classList.remove('active2');
+        })
+
+        menuButton4.addEventListener('click', function () {
+            menuButton4.classList.add('active2');
+            menuButton3.classList.remove('active2');
+            menuButton6.classList.remove('active2');
+            menuButton.classList.remove('active2');
+        })
+
+        menuButton6.addEventListener('click', function () {
+            menuButton6.classList.add('active2');
+            menuButton4.classList.remove('active2');
+            menuButton.classList.remove('active2');
+            menuButton3.classList.remove('active2');
+        })
+
+        let iconsing = document.querySelector('.iconsign');
+        let navbarlist = document.querySelector('.navbarlist');
+        let close = document.querySelector('.close');
+
+        iconsing.addEventListener('click', function () {
+            navbarlist.style.display = 'flex';
+            iconsing.style.display = 'none';
+            close.style.display = 'inline';
+        });
+
+        close.addEventListener('click', function () {
+            navbarlist.style.display = 'none';
+            iconsing.style.display = 'inline';
+            close.style.display = 'none';
+        });
+
+        document.querySelectorAll('.navbarlist .nav-link').forEach(link => {
+            link.addEventListener('click', function () {
+                if (window.innerWidth <= 737) {
+                    navbarlist.style.display = 'none';
+                    iconsing.style.display = 'inline';
+                    close.style.display = 'none';
+                }
+            });
+        });
+
+        let allContent = document.querySelector('.allContent');
+        let loader = document.querySelector('#loader');
+        setTimeout(() => {
+            allContent.style.display = 'block';
+            loader.style.display = 'none';
+        }, 1000);
+
+        // for self practice (kept unchanged)
+        const arr = [a = 10, b = 20, c = 30];
+        let [f, g, h] = arr;
+        [g, h, f] = [f, g, h];
+
+        const user = {
+            name: 'atul',
+            age: 20,
+            city: 'noida',
+            normal: function () { },
+            arro: () => { }
         }
-        else{
-            rej('some Error');
-            // console.log('Error:',rej);
+        user.normal();
+        user.arro();
+        user.name = 'hanuman singh';
+        let { name, age, city } = user;
+
+        class student {
+            constructor(...num) {
+                [this.n, this.a, this.c, this.ad, this.ps] = num;
+            }
+            showName() { console.log(this.n); }
+            showAge() { console.log(this.a); }
+            showCity() { console.log(this.c); }
+            showAdd() { console.log(this.ad); }
+            showPassInc() { console.log(`${this.ps}@abcde`); }
         }
-    }catch (err) {
-        //  console.log('Some thing error under',err);
-         
-    }
-})
+        let student1 = new student("atul", 29, 'noida', 'kamasin', 87678);
 
+        for (let x = 2; x <= 10; x++) {
+            for (let y = 1; y <= 10; y++) { }
+        }
 
-promise1.then(function(mes){
-    // console.log(mes);
-})
+        let res1 = { userId: 1, userName: 'atul singh', secondName: 'dheeraj', Status: 200 };
+        async function recive() {
+            let user = await fetch('https://jsonplaceholder.typicode.com/todos/1');
+            res1 = user.json();
+        }
+        recive();
 
-.then(function(err){
-    // console.log(err);
-}) 
-
-
-
+        const promise1 = new Promise((res, rej) => {
+            try {
+                if (res1) {
+                    res(`exicute: ${res1.userId}\n userName: ${res1.userName}\n secondName: ${res1.secondName} \n PRO-Status: ${res1.Status}`);
+                } else {
+                    rej('some Error');
+                }
+            } catch (err) { }
+        });
+        promise1.then(function (mes) { }).then(function (err) { });
     </script>
 </body>
 
@@ -1045,50 +980,22 @@ promise1.then(function(mes){
     integrity="sha512-AcqPGqrrAEtEwe+ADO5R8RbdFi7tuU7b/A2cJJH0Im0D18NRk5p5s4B3E5PMuO81KFw0ClN7J5SHVUJz7KOb0A=="
     crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
-
-
 <script>
     gsap.from(".nav-item p", {
         opacity: 0,
-        duration: 1.3,
-        x: 100,
-        stagger: 0.5
-    })
+        duration: 1.0,
+        x: 60,
+        stagger: 0.2,
+        clearProps: "opacity,transform"
+    });
 
-    gsap.from(".title", {
-        // y: 70,
-        // scale: 0,
-        duration: 1.6,
-    })
-    let ani = gsap.timeline()
-    ani.from(".logintype", {
-        // y: 70,
-        opacity: 0,
-        // scale: 0,
-        duration: 0.9,
-    })
-    ani.from(".profilelogo", {
-        // y: -75,
-        // scale: 0,
-        duration: 0.9,
-    })
-
-
-    gsap.from(".navber .myDic .six, four, one, button", {
-        y: 100,
-        opacity: 0,
-        duration: 1,
-        stagger: 0.4,
-
-    })
-    gsap.from("span", {
+    gsap.from(".div1 span", {
         repeat: -1,
         duration: 1.5,
         stagger: 0.1,
         yoyo: true,
         display: "none"
-
-    })
+    });
 </script>
 
 </html>
